@@ -1,104 +1,82 @@
-🚀 AI Resume Analyzer 📝
+# 🚀 AI Resume Analyzer 📝
 
-The AI Resume Analyzer is a smart web-based application that helps job seekers evaluate and improve their resumes by comparing them with a specific job description.
-It uses AI + NLP models to simulate how Applicant Tracking Systems (ATS) and recruiters assess resumes.
+The **AI Resume Analyzer** is a smart web-based application that helps job seekers evaluate and improve their resumes by comparing them with a job description using AI and NLP models. It simulates how ATS systems and recruiters analyze resumes.
 
-🔍 Features
-📄 1. Resume Text Extraction
+---
 
-Upload your resume (PDF), and the app automatically extracts and processes the content for analysis.
+## 🔍 Features
 
-🧾 2. Job Description Input
+- 📄 Extracts text from PDF resumes  
+- 🧾 Compares resume with job description  
+- 📊 Calculates ATS similarity score  
+- 🤖 Generates AI-based evaluation with scores  
+- 💡 Provides improvement suggestions  
+- 📥 Downloadable report  
 
-Provide a job description to define the criteria for evaluation.
+---
 
-📊 3. ATS Similarity Score
+## ⚙️ Setup & Run
 
-Using Sentence Transformers (BERT-based model), the app calculates how closely your resume matches the job description in terms of:
+### 1. Clone the Repository
 
-Keywords
+git clone https://github.com/Sahanabl26/AI-Resume-Analyzer.git  
+cd AI-Resume-Analyzer  
 
-Context
+---
 
-Relevance
+### 2. Create Virtual Environment
 
-🤖 4. AI-Powered Evaluation
+python -m venv myenv  
 
-Powered by Groq LLM (LLaMA 3.3), the system generates a detailed report:
+Activate (Windows):
 
-Scores each section (out of 5)
+myenv\Scripts\activate  
 
-Uses indicators like ✅ ❌ ⚠️
+---
 
-Provides human-like explanations
+### 3. Install Dependencies
 
-💡 5. Actionable Feedback
+pip install -r requirements.txt  
 
-Get personalized suggestions to improve:
+---
 
-Skills alignment
+### 4. Setup Environment Variables
 
-Resume structure
+Create a `.env` file in the root directory and add:
 
-Keyword optimization
+GROQ_API_KEY=your_api_key_here  
 
-📥 6. Downloadable Report
+Get your API key from: https://groq.com/
 
-Download the analysis report for future reference and improvements.
+---
 
-🎯 Why Use This Tool?
+### 5. Run the Application
 
-✔ Improve ATS compatibility
-✔ Get AI-based resume feedback instantly
-✔ Increase chances of shortlisting
-✔ Save time and effort
+streamlit run main.py  
 
-This project is ideal for:
+---
 
-Job seekers
+### 6. Open in Browser
 
-Students
+http://localhost:8501  
 
-Developers exploring AI in HR-tech
+---
 
-⚙️ Installation Guide
-✅ Prerequisites
+## 🔧 Customization
 
-Python installed
+- Modify prompt in main.py  
+- Change embedding model  
+- Switch LLM provider  
+- Customize UI  
 
-Git installed
+---
 
-1️⃣ Clone the Repository
-git clone https://github.com/Sahanabl26/AI-Resume-Analyzer.git
-cd AI-Resume-Analyzer
-2️⃣ Create Virtual Environment
-python -m venv myenv
+## ⭐ Support
 
-Activate it:
+If you found this project helpful, give it a ⭐ on GitHub!
 
-myenv\\Scripts\\activate   # Windows
-3️⃣ Install Dependencies
-pip install -r requirements.txt
-4️⃣ Setup Environment Variables
+---
 
-Create a .env file in the root directory:
+# 🎉 You're Ready!
 
-GROQ_API_KEY=your_api_key_here
-
-👉 Get your API key from: https://groq.com/
-
-5️⃣ Run the Application
-streamlit run main.py
-6️⃣ Open in Browser
-http://localhost:8501
-🔧 Customization Options
-
-You can easily modify:
-
-🔹 Prompt in main.py for different AI outputs
-
-🔹 Embedding model (sentence-transformers)
-
-🔹 LLM provider (Groq → OpenAI / others)
-
-🔹 UI styling and layout
+Upload your resume and analyze it 🚀
