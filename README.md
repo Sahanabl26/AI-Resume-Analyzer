@@ -200,11 +200,7 @@ Download Individual Reports
 * Recruiter analytics
 * Job recommendation system
 
----
 
-# 👩‍💻 Developer
-
-**Developed by Sahana**
 
 ---
 
