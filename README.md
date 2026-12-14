@@ -4,14 +4,11 @@ An AI-powered Resume Analyzer built using **Python, Streamlit, Sentence Transfor
 
 ## 🖥️ Application Screenshots
 
-### 1. Home Page
 ![Home Page](images/Home.png)
 
-### 2. Resume Analysis Result
-![Result 1](images/result1.png)
+![Resume Ranking](images/result1.png)
 
-### 3. Detailed Analysis
-![Result 2](images/result2.png)
+![Detailed Analysis](images/result2.png)
 
 ## ✨ Features
 
